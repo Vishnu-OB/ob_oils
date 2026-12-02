@@ -56,4 +56,5 @@ jspm_packages/
 
 # Demo seeder and test file
 ob_oils/setup_demo.py
+ob_oils/setup_masters.py
 ob_oils/tests/test_ob_oils.py
