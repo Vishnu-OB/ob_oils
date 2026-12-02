@@ -53,3 +53,7 @@ jspm_packages/
 
 # Aider AI Chat
 .aider*
+
+# Demo seeder and test file
+ob_oils/setup_demo.py
+ob_oils/tests/test_ob_oils.py
