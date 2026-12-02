@@ -1,0 +1,28 @@
+{
+ "app": "ob_oils",
+ "creation": "2026-11-27 14:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "chart-column",
+ "idx": 0,
+ "items": [
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "calendar-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Daily Oil Production", "link_to": "Daily Oil Production", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "warehouse", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Tank-wise Oil Stock", "link_to": "Tank-wise Oil Stock", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "chart-column", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Oil Extraction Yield and Loss", "link_to": "Oil Extraction Yield and Loss", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "triangle-alert", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Stage-wise Manufacturing Loss", "link_to": "Stage-wise Manufacturing Loss", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "layers", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Oil Cake Production", "link_to": "Oil Cake Production", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "coins", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Oil Production Cost", "link_to": "Oil Production Cost", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "package", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Oil Packing and Cost Summary", "link_to": "Oil Packing and Cost Summary", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "factory", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Oil Machine Utilisation", "link_to": "Oil Machine Utilisation", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "receipt", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Oil Sales and Profit", "link_to": "Oil Sales and Profit", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "list-tree", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Oil Batch Traceability", "link_to": "Oil Batch Traceability", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "clock", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Oil Batch Expiry", "link_to": "Oil Batch Expiry", "link_type": "Report", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"}
+ ],
+ "modified": "2026-11-27 15:32:00.000000",
+ "modified_by": "Administrator",
+ "module": "OB Oils",
+ "name": "Oil Reports",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Oil Reports"
+}

@@ -1,0 +1,129 @@
+{
+ "actions": [],
+ "creation": "2026-11-27 14:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "default_company",
+  "default_oil_density_kg_per_litre",
+  "max_process_loss_percentage",
+  "min_expected_oil_yield_percentage",
+  "column_break_settings",
+  "block_rejected_warehouse_release",
+  "enforce_tank_capacity",
+  "enforce_qc_before_packing",
+  "notifications_section",
+  "notify_supervisor_on_excess_loss",
+  "supervisor_role",
+  "supervisor_user"
+ ],
+ "fields": [
+  {
+   "fieldname": "default_company",
+   "fieldtype": "Link",
+   "label": "Default Company",
+   "options": "Company"
+  },
+  {
+   "default": "0.915",
+   "description": "Default Kg per Litre used for bulk-to-pack conversion when an Item has no custom density.",
+   "fieldname": "default_oil_density_kg_per_litre",
+   "fieldtype": "Float",
+   "label": "Default Oil Density (Kg/Litre)",
+   "non_negative": 1,
+   "precision": "4"
+  },
+  {
+   "default": "3",
+   "description": "Alert supervisor when manufacturing process loss % exceeds this percentage.",
+   "fieldname": "max_process_loss_percentage",
+   "fieldtype": "Percent",
+   "label": "Max Process Loss % (Alert Limit)"
+  },
+  {
+   "default": "35",
+   "description": "Warn when actual oil extraction yield % falls below this threshold.",
+   "fieldname": "min_expected_oil_yield_percentage",
+   "fieldtype": "Percent",
+   "label": "Min Expected Oil Yield %"
+  },
+  {
+   "fieldname": "column_break_settings",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "block_rejected_warehouse_release",
+   "fieldtype": "Check",
+   "label": "Block Release or Sale from Rejected Warehouse"
+  },
+  {
+   "default": "1",
+   "fieldname": "enforce_tank_capacity",
+   "fieldtype": "Check",
+   "label": "Enforce Oil Storage Tank Capacity (Kg)"
+  },
+  {
+   "default": "1",
+   "fieldname": "enforce_qc_before_packing",
+   "fieldtype": "Check",
+   "label": "Require Quality Inspection on Filtered Oil Before Packing"
+  },
+  {
+   "fieldname": "notifications_section",
+   "fieldtype": "Section Break",
+   "label": "Supervisor Alerts"
+  },
+  {
+   "default": "1",
+   "fieldname": "notify_supervisor_on_excess_loss",
+   "fieldtype": "Check",
+   "label": "Notify Supervisor on Excess Wastage"
+  },
+  {
+   "default": "Manufacturing Manager",
+   "fieldname": "supervisor_role",
+   "fieldtype": "Link",
+   "label": "Supervisor Role",
+   "options": "Role"
+  },
+  {
+   "fieldname": "supervisor_user",
+   "fieldtype": "Link",
+   "label": "Supervisor User (Optional)",
+   "options": "User"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-11-27 14:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "OB Oils",
+ "name": "OB Oils Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Manufacturing Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Manufacturing User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

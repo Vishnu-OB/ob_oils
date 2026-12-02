@@ -1,0 +1,26 @@
+{
+ "app": "ob_oils",
+ "creation": "2026-11-27 14:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "shelf-rack-duotone",
+ "idx": 0,
+ "items": [
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "package", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Item", "link_to": "Item", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "layers", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Item Group", "link_to": "Item Group", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "tag", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Item Attribute", "link_to": "Item Attribute", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "warehouse", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Warehouse & Oil Tanks", "link_to": "Warehouse", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "layers", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Batch", "link_to": "Batch", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "scale", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "UOM", "link_to": "UOM", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "arrow-left-right", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "UOM Conversion Factor", "link_to": "UOM Conversion Factor", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "coins", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Item Price", "link_to": "Item Price", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "file-text", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Price List", "link_to": "Price List", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"}
+ ],
+ "modified": "2026-11-27 15:32:00.000000",
+ "modified_by": "Administrator",
+ "module": "OB Oils",
+ "name": "Oil Masters",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Oil Masters"
+}

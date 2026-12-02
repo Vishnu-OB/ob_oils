@@ -1,0 +1,79 @@
+{
+ "app": "ob_oils",
+ "creation": "2026-11-27 14:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "layers",
+   "link_to": "OB Oils",
+   "link_type": "Sidebar",
+   "title": "OB Oils"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "shelf-rack-soft",
+   "link_to": "Oil Masters",
+   "link_type": "Sidebar",
+   "title": "Masters"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "shopping-cart-soft",
+   "link_to": "Oil Buying",
+   "link_type": "Sidebar",
+   "title": "Buying"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "factory-soft",
+   "link_to": "Oil Manufacturing",
+   "link_type": "Sidebar",
+   "title": "Manufacturing"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "quality-seal-soft",
+   "link_to": "Oil Quality and Stock",
+   "link_type": "Sidebar",
+   "title": "Quality & Stock"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "storefront-soft",
+   "link_to": "Oil Selling",
+   "link_type": "Sidebar",
+   "title": "Selling"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "chart-column",
+   "link_to": "Oil Reports",
+   "link_type": "Sidebar",
+   "title": "Reports"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "sliders-soft",
+   "link_to": "Oil Setup",
+   "link_type": "Sidebar",
+   "title": "Setup"
+  }
+ ],
+ "modified": "2026-11-27 15:32:00.000000",
+ "modified_by": "Administrator",
+ "name": "ob_oils",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

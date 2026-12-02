@@ -1,0 +1,24 @@
+{
+ "app": "ob_oils",
+ "creation": "2026-11-27 14:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "storefront-duotone",
+ "idx": 0,
+ "items": [
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "user-round", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Customer", "link_to": "Customer", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "layers", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Customer Group", "link_to": "Customer Group", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "file-text", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Price List", "link_to": "Price List", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "file-text", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Quotation", "link_to": "Quotation", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "clipboard-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Sales Order", "link_to": "Sales Order", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "truck", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Delivery Note", "link_to": "Delivery Note", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "receipt", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Sales Invoice", "link_to": "Sales Invoice", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"}
+ ],
+ "modified": "2026-11-27 15:32:00.000000",
+ "modified_by": "Administrator",
+ "module": "OB Oils",
+ "name": "Oil Selling",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Oil Selling"
+}

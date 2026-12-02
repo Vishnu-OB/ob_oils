@@ -8,18 +8,17 @@ app_license = "mit"
 # Apps
 # ------------------
 
-# required_apps = []
+required_apps = ["frappe", "erpnext"]
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "ob_oils",
-# 		"logo": "/assets/ob_oils/logo.png",
-# 		"title": "OB Oils",
-# 		"route": "/ob_oils",
-# 		"has_permission": "ob_oils.api.permission.has_app_permission",
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "ob_oils",
+		"logo": "/assets/ob_oils/images/logo.svg",
+		"title": "OB Oils",
+		"route": "/desk/ob-oils",
+	}
+]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
@@ -52,7 +51,12 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {
+	"Item": "public/js/item.js",
+	"BOM": "public/js/bom.js",
+	"Job Card": "public/js/job_card.js",
+	"Stock Entry": "public/js/stock_entry.js",
+}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_kanban_js = {"doctype" : "public/js/doctype_kanban.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
@@ -96,7 +100,8 @@ app_license = "mit"
 # ------------
 
 # before_install = "ob_oils.install.before_install"
-# after_install = "ob_oils.install.after_install"
+after_install = "ob_oils.setup.ensure_custom_fields"
+after_migrate = "ob_oils.setup.ensure_custom_fields"
 
 # Uninstallation
 # ------------
@@ -159,13 +164,28 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
-# doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
-# }
+doc_events = {
+	"Item": {
+		"validate": "ob_oils.overrides.item.validate_item",
+	},
+	"BOM": {
+		"validate": "ob_oils.overrides.bom.validate_bom",
+	},
+	"Job Card": {
+		"validate": "ob_oils.overrides.job_card.validate_job_card",
+		"on_submit": "ob_oils.overrides.job_card.on_submit_job_card",
+	},
+	"Stock Entry": {
+		"validate": "ob_oils.overrides.stock_entry.validate_stock_entry",
+		"on_submit": "ob_oils.overrides.stock_entry.on_submit_stock_entry",
+	},
+	"Delivery Note": {
+		"validate": "ob_oils.overrides.delivery_note.validate_delivery_note",
+	},
+	"Sales Invoice": {
+		"validate": "ob_oils.overrides.delivery_note.validate_sales_invoice",
+	},
+}
 
 # Scheduled Tasks
 # ---------------

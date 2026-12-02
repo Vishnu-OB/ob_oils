@@ -1,0 +1,27 @@
+{
+ "app": "ob_oils",
+ "creation": "2026-11-27 14:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "factory-duotone",
+ "idx": 0,
+ "items": [
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "wrench", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Workstation", "link_to": "Workstation", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "settings", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Operation", "link_to": "Operation", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "layers", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Routing", "link_to": "Routing", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "network", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "BOM Creator", "link_to": "BOM Creator", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "list-tree", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "BOM", "link_to": "BOM", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "calendar-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Production Plan", "link_to": "Production Plan", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "factory", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Work Order", "link_to": "Work Order", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "clipboard-list", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Job Card", "link_to": "Job Card", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "triangle-alert", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Downtime Entry", "link_to": "Downtime Entry", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "settings", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Manufacturing Settings", "link_to": "Manufacturing Settings", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"}
+ ],
+ "modified": "2026-11-27 14:05:00.000000",
+ "modified_by": "Administrator",
+ "module": "OB Oils",
+ "name": "Oil Manufacturing",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Oil Manufacturing"
+}

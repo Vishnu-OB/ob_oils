@@ -1,0 +1,23 @@
+{
+ "aggregate_function_based_on": "ob_oil_cake_qty",
+ "creation": "2026-11-27 15:10:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Stock Entry",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Stock Entry\",\"docstatus\",\"=\",1,false],[\"Stock Entry\",\"purpose\",\"=\",\"Manufacture\",false],[\"Stock Entry\",\"ob_oil_cake_qty\",\">\",0,false]]",
+ "function": "Sum",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Oil Cake Produced (Kg)",
+ "modified": "2026-11-27 15:18:00.000000",
+ "modified_by": "Administrator",
+ "module": "OB Oils",
+ "name": "Oil Cake Produced",
+ "owner": "Administrator",
+ "show_full_number": 1,
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

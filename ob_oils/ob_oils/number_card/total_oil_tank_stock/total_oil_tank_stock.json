@@ -1,0 +1,21 @@
+{
+ "creation": "2026-11-27 15:10:00.000000",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "dynamic_filters_json": "[]",
+ "filters_json": "{}",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "label": "Total Oil Tank Stock (Kg)",
+ "method": "ob_oils.overrides.utils.get_tank_stock_number_card",
+ "modified": "2026-11-27 15:10:00.000000",
+ "modified_by": "Administrator",
+ "module": "OB Oils",
+ "name": "Total Oil Tank Stock",
+ "owner": "Administrator",
+ "show_full_number": 1,
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Custom"
+}

@@ -1,0 +1,28 @@
+{
+ "app": "ob_oils",
+ "creation": "2026-11-27 14:05:00.000000",
+ "docstatus": 0,
+ "doctype": "Sidebar",
+ "header_icon": "sliders-duotone",
+ "idx": 0,
+ "items": [
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "settings", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "OB Oils Settings", "link_to": "OB Oils Settings", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "building-complex", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Company", "link_to": "Company", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "calendar-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Fiscal Year", "link_to": "Fiscal Year", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "triangle-alert", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Notification Log", "link_to": "Notification Log", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "users", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "User", "link_to": "User", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "shield-check", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Role", "link_to": "Role", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "settings", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "System Settings", "link_to": "System Settings", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "globe", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Global Defaults", "link_to": "Global Defaults", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "printer", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Print Format", "link_to": "Print Format", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "layers", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Dock", "link_to": "Dock", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"},
+  {"added": 0, "child": 0, "collapsible": 1, "hidden": 0, "icon": "layout-grid", "indent": 0, "is_default_module": 0, "keep_closed": 0, "label": "Workspace", "link_to": "Workspace", "link_type": "DocType", "open_in_new_tab": 0, "show_arrow": 0, "type": "Link"}
+ ],
+ "modified": "2026-11-27 14:05:00.000000",
+ "modified_by": "Administrator",
+ "module": "OB Oils",
+ "name": "Oil Setup",
+ "owner": "Administrator",
+ "standard": 1,
+ "title": "Oil Setup"
+}
